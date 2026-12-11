@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>98.PRINTLAB | 3D Printing Store</title>
+<style>
+:root{--ink:#111827;--muted:#64748b;--orange:#f97316;--pale:#fff7ed;--line:#e5e7eb;--bg:#f8fafc}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:#fff}a{text-decoration:none;color:inherit}
+header{position:sticky;top:0;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:5}
+.nav{max-width:1160px;margin:auto;padding:15px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-weight:900;font-size:21px;letter-spacing:-.7px}.brand span{color:var(--orange)}.navlinks{display:flex;gap:24px;font-size:14px;color:#475569}.navlinks a:hover{color:var(--orange)}
+.btn{display:inline-block;border:0;border-radius:10px;padding:12px 18px;font-weight:750;background:var(--orange);color:white;cursor:pointer}.btn.dark{background:var(--ink)}.btn.outline{background:white;color:var(--ink);border:1px solid var(--line)}
+.wrap{max-width:1160px;margin:auto;padding:0 22px}.hero{background:linear-gradient(115deg,#111827 0%,#1f2937 68%,#3b2419 100%);color:white;padding:76px 0 68px}
+.heroGrid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:42px}.eyebrow{color:#fdba74;font-size:12px;font-weight:800;letter-spacing:2px}.hero h1{font-size:clamp(38px,5vw,62px);line-height:1.04;letter-spacing:-2px;margin:16px 0}.hero p{color:#cbd5e1;line-height:1.7;max-width:520px}.heroVisual{min-height:310px;border:1px solid #ffffff22;border-radius:24px;background:radial-gradient(circle at 70% 30%,#fb923c55,transparent 38%),linear-gradient(145deg,#334155,#0f172a);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}.cube{width:150px;height:150px;transform:rotate(-25deg) skew(5deg);border:3px solid #fdba74;background:linear-gradient(135deg,#fb923c99,#7c2d12aa);box-shadow:25px 25px 0 #f9731633,50px 50px 0 #f9731618}.heroVisual:after{content:"98";position:absolute;right:25px;bottom:0;font-size:150px;font-weight:900;color:#ffffff0d}
+section{padding:66px 0}.sectionHead{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:26px}.sectionHead h2{font-size:30px;margin:8px 0}.sub{color:var(--muted);line-height:1.6}.tag{font-size:11px;font-weight:800;letter-spacing:1.5px;color:var(--orange)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:white}.productArt{height:190px;background:linear-gradient(135deg,#f1f5f9,#e2e8f0);display:flex;align-items:center;justify-content:center;font-size:60px}.cardBody{padding:17px}.card h3{font-size:17px;margin:0 0 7px}.card p{font-size:13px;color:var(--muted);line-height:1.5;min-height:40px}.price{font-size:18px;font-weight:850;margin:14px 0}.small{font-size:12px;color:var(--muted)}
+.serviceGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.service{background:var(--bg);padding:23px;border-radius:16px;border:1px solid var(--line)}.service .ico{font-size:28px}.service h3{margin:12px 0 8px}.service p{color:var(--muted);font-size:14px;line-height:1.6}
+.priceTable{width:100%;border-collapse:collapse;background:white;border:1px solid var(--line);border-radius:14px;overflow:hidden}.priceTable th,.priceTable td{text-align:left;padding:15px;border-bottom:1px solid var(--line);font-size:14px}.priceTable th{background:#f8fafc}.notice{background:var(--pale);border:1px solid #fed7aa;color:#9a3412;padding:14px;border-radius:12px;font-size:13px;line-height:1.6;margin-top:14px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{padding:20px;border:1px solid var(--line);border-radius:15px}.num{background:var(--pale);color:var(--orange);font-weight:900;border-radius:9px;padding:8px 11px;display:inline-block}.step h3{font-size:16px}.step p{font-size:13px;color:var(--muted);line-height:1.5}
+.order{background:var(--ink);color:white;border-radius:22px;padding:34px;display:grid;grid-template-columns:1fr 1fr;gap:30px}.order p{color:#cbd5e1;line-height:1.6}.form{display:grid;gap:11px}.form input,.form select,.form textarea{width:100%;padding:13px;border:1px solid #475569;border-radius:9px;background:#1f2937;color:white;font:inherit}.form textarea{min-height:90px}.form label{font-size:12px;color:#cbd5e1}
+footer{background:#0b1220;color:#cbd5e1;padding:32px 0;margin-top:60px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot strong{color:white}
+.wa{position:fixed;right:20px;bottom:20px;background:#16a34a;color:white;border-radius:50px;padding:14px 18px;font-weight:800;box-shadow:0 8px 25px #0003;z-index:8}
+@media(max-width:760px){.navlinks{display:none}.hero{padding:55px 0}.heroGrid,.order{grid-template-columns:1fr}.heroVisual{min-height:220px}.grid,.serviceGrid{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.sectionHead{display:block}}
+@media(max-width:480px){.grid,.serviceGrid,.steps{grid-template-columns:1fr}.hero h1{font-size:42px}.order{padding:24px}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+  <a class="brand" href="#">98<span>.</span>PRINTLAB</a>
+  <nav class="navlinks"><a href="#katalog">Katalog</a><a href="#layanan">Jasa 3D Print</a><a href="#harga">Harga</a><a href="#cara">Cara Pesan</a><a href="#kontak">Kontak</a></nav>
+  <a class="btn" href="#pesan">Pesan Sekarang</a>
+</div></header>
+<main>
+<section class="hero"><div class="wrap heroGrid">
+  <div><div class="eyebrow">DESIGN • PRINT • CREATE</div><h1>Bring Your Ideas<br>to Life.</h1>
+  <p>Wujudkan ide menjadi produk nyata bersama 98.PRINTLAB. Tersedia produk 3D printing siap beli dan layanan cetak custom untuk kebutuhan personal, hobi, pendidikan, hingga prototipe.</p>
+  <a class="btn" href="#katalog">Jelajahi Katalog</a> <a class="btn dark" href="#pesan">Cetak Custom</a></div>
+  <div class="heroVisual" aria-label="Ilustrasi objek 3D"><div class="cube"></div></div>
+</div></section>
+<section id="katalog"><div class="wrap">
+  <div class="sectionHead"><div><div class="tag">OUR PRODUCTS</div><h2>Katalog Produk</h2><div class="sub">Pilihan produk 3D printing dari 98.PRINTLAB.</div></div><span class="small">Contoh katalog — produk dapat diperbarui</span></div>
+  <div class="grid">
+    <article class="card"><div class="productArt">⚙️</div><div class="cardBody"><h3>Komponen Mekanik</h3><p>Gear, bracket, dudukan, dan komponen fungsional.</p><div class="price">Mulai Rp15.000</div><a class="btn" href="#pesan">Pesan Produk</a></div></article>
+    <article class="card"><div class="productArt">🧩</div><div class="cardBody"><h3>Miniatur & Figure</h3><p>Miniatur dekoratif, karakter, dan model koleksi.</p><div class="price">Mulai Rp20.000</div><a class="btn" href="#pesan">Pesan Produk</a></div></article>
+    <article class="card"><div class="productArt">🏠</div><div class="cardBody"><h3>Home Accessories</h3><p>Organizer meja, gantungan, pot, dan aksesori rumah.</p><div class="price">Mulai Rp10.000</div><a class="btn" href="#pesan">Pesan Produk</a></div></article>
+  </div>
+</div></section>
+<section id="layanan" style="background:#f8fafc"><div class="wrap">
+  <div class="tag">OUR SERVICES</div><h2>Solusi 3D Printing</h2><p class="sub">Dari file digital hingga produk fisik.</p>
+  <div class="serviceGrid">
+    <div class="service"><div class="ico">🖨️</div><h3>3D Printing Service</h3><p>Cetak objek berdasarkan file STL, 3MF, atau OBJ yang Anda miliki.</p></div>
+    <div class="service"><div class="ico">📐</div><h3>Desain 3D Custom</h3><p>Bantuan pembuatan atau penyesuaian model 3D sesuai kebutuhan.</p></div>
+    <div class="service"><div class="ico">🧪</div><h3>Prototype & Part</h3><p>Pembuatan purwarupa, komponen mekanik, dan model pengembangan produk.</p></div>
+  </div>
+</div></section>
+<section id="harga"><div class="wrap">
+  <div class="tag">PRICE GUIDE</div><h2>Estimasi Harga</h2><p class="sub">Harga akhir dihitung berdasarkan berat, waktu cetak, material, dan tingkat kerumitan.</p>
+  <table class="priceTable"><thead><tr><th>Layanan</th><th>Estimasi harga</th></tr></thead><tbody>
+  <tr><td>PLA Basic</td><td>Mulai Rp1.000/gram</td></tr><tr><td>PETG</td><td>Mulai Rp1.500/gram</td></tr><tr><td>TPU fleksibel</td><td>Mulai Rp2.000/gram</td></tr><tr><td>Desain 3D</td><td>Menyesuaikan tingkat kesulitan</td></tr></tbody></table>
+  <div class="notice"><strong>Catatan:</strong> Angka di atas hanya contoh harga awal untuk rancangan website, bukan penawaran final. Sesuaikan dengan biaya material, listrik, mesin, finishing, dan margin usaha Anda.</div>
+</div></section>
+<section id="cara" style="background:#f8fafc"><div class="wrap">
+  <div class="tag">HOW TO ORDER</div><h2>Cara Pemesanan</h2><div class="steps">
+  <div class="step"><span class="num">01</span><h3>Pilih Produk</h3><p>Pilih produk katalog atau tentukan kebutuhan custom.</p></div>
+  <div class="step"><span class="num">02</span><h3>Kirim File</h3><p>Kirim file 3D atau referensi gambar melalui WhatsApp.</p></div>
+  <div class="step"><span class="num">03</span><h3>Konfirmasi</h3><p>Kami cek desain, material, estimasi biaya, dan waktu produksi.</p></div>
+  <div class="step"><span class="num">04</span><h3>Produksi & Kirim</h3><p>Pesanan dicetak, diperiksa, lalu dikirim ke alamat Anda.</p></div>
+  </div>
+</div></section>
+<section id="pesan"><div class="wrap"><div class="order">
+  <div><div class="eyebrow">START YOUR ORDER</div><h2>Siap mencetak ide Anda?</h2><p>Isi detail singkat di samping. Website akan menyiapkan pesan pesanan untuk dikirim melalui WhatsApp 98.PRINTLAB.</p><p class="small">Untuk file STL/3MF/OBJ, lampirkan langsung melalui chat WhatsApp setelah pesan terbuka.</p></div>
+  <form class="form" onsubmit="sendOrder(event)">
+    <div><label>Nama</label><input id="nama" required placeholder="Nama Anda"></div>
+    <div><label>Jenis pesanan</label><select id="jenis"><option>Produk katalog</option><option>Jasa 3D printing custom</option><option>Desain 3D custom</option><option>Prototype / komponen</option></select></div>
+    <div><label>Material (opsional)</label><select id="material"><option>Belum tahu / konsultasi</option><option>PLA</option><option>PETG</option><option>TPU</option><option>ABS</option></select></div>
+    <div><label>Detail pesanan</label><textarea id="detail" required placeholder="Nama produk, ukuran, jumlah, warna, atau kebutuhan lainnya"></textarea></div>
+    <button class="btn" type="submit">Kirim Pesanan via WhatsApp</button>
+  </form>
+</div></div></section>
+</main>
+<footer id="kontak"><div class="wrap foot"><div><strong>98.PRINTLAB</strong><div class="small">DESIGN • PRINT • CREATE</div></div><div class="small">WhatsApp: atur nomor pada file website<br>Instagram: tambahkan akun toko Anda</div><div class="small">© 98.PRINTLAB. All rights reserved.</div></div></footer>
+<a class="wa" href="#" onclick="openWA();return false">WhatsApp</a>
+<script>
+/* GANTI dengan nomor WhatsApp toko: kode negara 62, tanpa tanda +, spasi, atau angka 0 di depan. */
+const WHATSAPP_NUMBER = "628xxxxxxxxxx";
+function openWA(){if(WHATSAPP_NUMBER.includes("x")){alert("Atur nomor WhatsApp toko pada bagian WHATSAPP_NUMBER di file HTML.");return;}window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent("Halo 98.PRINTLAB, saya ingin bertanya tentang layanan 3D Printing."),"_blank");}
+function sendOrder(e){e.preventDefault();if(WHATSAPP_NUMBER.includes("x")){alert("Atur nomor WhatsApp toko pada bagian WHATSAPP_NUMBER di file HTML.");return;}
+const msg=`Halo 98.PRINTLAB, saya ingin memesan.%0A nama: ${encodeURIComponent(document.getElementById('nama').value)}%0AJenis: ${encodeURIComponent(document.getElementById('jenis').value)}%0AMaterial: ${encodeURIComponent(document.getElementById('material').value)}%0ADetail: ${encodeURIComponent(document.getElementById('detail').value)}`;
+window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+msg,"_blank");}
+</script>
+</body></html>
